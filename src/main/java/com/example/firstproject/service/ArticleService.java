@@ -43,7 +43,7 @@ public class ArticleService {
         // 3. 잘못된 요청 처리
         if (target == null || id != article.getId()) {
             // 400, 잘못된 요청 처리
-            log.info("잘못된 요청! id: {}, article: {}", id, target.toString());
+            log.info("잘못된 요청!");
             return null;
         }
 
